@@ -1,0 +1,343 @@
+.page {
+  font-family: "Inter";
+}
+
+.header {
+  border: 1px solid red;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 25px;
+}
+
+.header__logo {
+  width: 112px;
+  height: 43px;
+}
+.header__login {
+  width: 122px;
+  height: 63px;
+  color: #606060;
+  background-color: white;
+}
+.header__login {
+  width: 122px;
+  height: 63px;
+  background-color: white;
+  font-size: 18px;
+  line-height: 26.7px;
+  font-weight: bold;
+  color: #606060;
+  border-radius: 15px;
+  border: none;
+}
+.header__login:hover {
+  opacity: 0.8;
+}
+.header__signup {
+  width: 122px;
+  height: 63px;
+  background-color: #6c5fbc;
+  font-size: 18px;
+  line-height: 26.7px;
+  font-weight: bold;
+  color: white;
+  border-radius: 15px;
+  border: none;
+}
+.header__signup:hover {
+  opacity: 0.8;
+}
+.header__login:hover {
+  opacity: 0.8;
+}
+.header__navs {
+  display: flex;
+  gap: 25px;
+}
+
+.header__link {
+  text-decoration: none;
+  color: #606060;
+}
+
+.header__link:hover {
+  text-decoration: underline;
+  opacity: 0.6;
+  text-underline-offset: 4px;
+}
+
+.download__app-block {
+  width: 1262px;
+  height: 745px;
+  border: 5px gray solid;
+  display: flex;
+  justify-content: space-between;
+}
+
+.download__app-text {
+  width: 560px;
+  height: 560px;
+  border: 3px red solid;
+  margin-top: 88px;
+}
+.title__color {
+  color: #6c5fbc;
+  font-family: "Poppins";
+}
+.Mobile-app_photo {
+  width: 371.46px;
+  height: 625px;
+  margin-left: 25px;
+  margin-top: 15px;
+}
+.main {
+  border: 6px solid green;
+  justify-content: space-around;
+  padding: 25px;
+  display: flex;
+}
+.main__content {
+  width: 568px;
+  border: 2px solid blue;
+}
+.main__subtitle {
+  font-size: 15px;
+  font-weight: 600;
+  line-height: 120%;
+  color: #201f1f;
+}
+.main__title {
+  font-size: 75px;
+  font-weight: 700;
+  line-height: 120%;
+  color: #201f1f;
+  font-family: "Poppins";
+}
+.main__text {
+  font-size: 18px;
+  font-weight: 400;
+  line-height: 28px;
+  color: #201f1f;
+}
+.main__image {
+  width: 30vw;
+  height: 60vh;
+  border: 1px solid red;
+}
+.photo__pro-possibilities {
+  width: 514.71px;
+  height: 122px;
+}
+.photo__text---down {
+  width: 530.77px;
+  height: 51px;
+  margin-top: 175.7895127845963871px;
+  margin-left: -505px;
+}
+.healthy-products {
+  width: 530px;
+  height: 51px;
+  margin-top: 275.55px;
+  margin-left: -530px;
+}
+.Vector14 {
+  width: 165px;
+  height: 75px;
+}
+.download__app-button {
+  background: #6c5fbc;
+  color: white;
+  border: none;
+  border-radius: 12px;
+  width: 160px;
+  height: 60px;
+}
+.download__app-button:hover {
+  cursor: pointer;
+  opacity: 1;
+  background: #58508b;
+  color: #988fd1;
+}
+.download__app-button:active {
+  vertical-align: middle;
+  color: #614cec;
+  background: #4e42a2;
+  cursor: progress;
+}
+.my__block {
+  color: #201f1f;
+  background: #6c5fbc;
+  width: 1214px;
+  height: 280px;
+  border: 1px solid black;
+  border-radius: 10px;
+  position: relative;
+  position: relative;
+  position: relative;
+  position: relative;
+  z-index: 4;
+  display: flex;
+}
+.food__image {
+  left: 800px;
+  z-index: 6;
+  top: 50px;
+  width: 274.06px;
+  height: 276.01px;
+  border: 1px solid lime;
+  position: absolute;
+}
+.background__image {
+  width: 1214px;
+  height: 280px;
+  border: 1px solid black;
+  border-radius: 10px;
+  position: absolute;
+  z-index: 5;
+  top: 0px;
+  left: 0px;
+}
+.button__main {
+  z-index: 6;
+  width: 132.37px;
+  height: 53.44px;
+  border-radius: 11.25px;
+  position: absolute;
+  position: relative;
+  left: 310px;
+  top: 175px;
+  right: 1px;
+  font-family: Poppins;
+  font-weight: 500;
+  color: #f7f8fa;
+  background: #6c5fbc;
+}
+.get__procent {
+  top: 5px;
+  left: 15px;
+  z-index: 6;
+  font-size: 70px;
+  color: #ffffff;
+  font-family: Poppins;
+  font-weight: 800;
+  position: absolute;
+}
+.write__email {
+  border-radius: 15px;
+  width: 439px;
+  height: 68px;
+  position: absolute;
+  top: 514px;
+  left: 196px;
+}
+
+.restaurants__title {
+  text-align: center;
+  margin-bottom: 30px;
+  font-size: 28px;
+  font-weight: bold;
+  color: #333;
+}
+
+.restaurants__title-color {
+  color: #6c5fbc;
+}
+
+.restaurants__container {
+  width: 100%;
+  height: 641px;
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+}
+
+.restaurants_item {
+  width: 30%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  border-radius: 8px;
+  padding: 15px;
+  box-sizing: border-box;
+  margin-top: -210px;
+}
+
+.restaurants_image {
+  width: 80%; /* Изображение занимает 80% ширины блока */
+  height: 420px;
+  object-fit: cover;
+  clip-path: inset(50% 0 0 0 round 30px 30px 0 0);
+  margin-bottom: 15px;
+}
+
+.caption {
+  width: 80%;
+  text-align: left;
+  padding-left: 0;
+  margin-left: 0;
+  font-size: 18px;
+  font-weight: 600;
+  color: #444;
+}
+
+.highlight {
+  width: 100px;
+  height: 30px;
+  background: #f7edd0;
+  color: #daa31a;
+  text-align: center;
+  border-radius: 5px;
+  line-height: 30px;
+}
+
+.highlight__burger {
+  width: 100px;
+  height: 30px;
+  background: #f7c5ba;
+  color: #fb471d;
+  text-align: center;
+  border-radius: 5px;
+  line-height: 30px;
+}
+
+.rating-container {
+  display: flex;
+  align-items: center;
+  gap: 8px; /* Расстояние между элементами */
+  margin-top: 8px; /* Отступ от предыдущего элемента */
+}
+
+.star-icon {
+  width: 40px;
+  height: 40px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: none;
+  border: none;
+}
+.star-icon:hover {
+  opacity: 0.8;
+}
+.flag-icon {
+  width: 40px;
+  height: 40px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: none;
+}
+.flag-icon:hover {
+  opacity: 0.8;
+}
+.main__caption {
+  font-size: 42px;
+  font-weight: 600;
+}
+
+.time__caption {
+  font-size: 36px;
+  color: #8e97a6;
+  font-weight: 400;
+}
